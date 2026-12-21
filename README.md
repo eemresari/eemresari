@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:6C63FF,100:302B63&height=200&section=header&text=Emre%20Sar%C4%B1&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=32&desc=AI%20%C2%B7%20Computer%20Vision%20%C2%B7%20Interactive%20Exhibits&descSize=18&descAlignY=52" width="100%" alt="Emre Sarı"/>
 
-<a href="mailto:isgelistirme.kbm@gmail.com"><img src="https://img.shields.io/badge/Email-isgelistirme.kbm%40gmail.com-4F46E5?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117" alt="email"/></a>
+<a href="mailto:mehmetemresari42@gmail.com"><img src="https://img.shields.io/badge/Email-isgelistirme.kbm%40gmail.com-4F46E5?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117" alt="email"/></a>
 <img src="https://img.shields.io/badge/Based%20in-T%C3%BCrkiye-6C63FF?style=flat-square&labelColor=0D1117" alt="location"/>
 
 </div>
